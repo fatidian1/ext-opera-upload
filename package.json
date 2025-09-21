@@ -1,0 +1,36 @@
+{
+  "name": "ext-opera-upload",
+  "version": "1.0.0",
+  "description": "Package for uploading opera extensions.",
+  "keywords": [
+    "opera",
+    "extension",
+    "upload",
+    "ext",
+    "publish"
+  ],
+  "homepage": "https://github.com/fatidian1/ext-opera-upload#readme",
+  "bugs": {
+    "url": "https://github.com/fatidian1/ext-opera-upload/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fatidian1/ext-opera-upload.git"
+  },
+  "license": "MIT",
+  "author": "fatidian1",
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write index.js index.d.ts",
+    "format:check": "prettier --check index.js index.d.ts"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "puppeteer": "^24.22.0"
+  }
+}
