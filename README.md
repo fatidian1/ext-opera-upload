@@ -38,7 +38,7 @@ npm install ext-opera-upload
 
 ### JavaScript (CommonJS)
 ```js
-const { extOperaUpload } = require('ext-opera-upload');
+const { extOperaUpload, OperaUploadAction } = require('ext-opera-upload');
 
 (async () => {
   try {
@@ -47,7 +47,7 @@ const { extOperaUpload } = require('ext-opera-upload');
       email: process.env.OPERA_EMAIL,
       password: process.env.OPERA_PASSWORD,
       packagePath: 'path/to/your-extension.zip',
-      action: 'upload', // 'verify' | 'upload' | 'publish'
+      action: OperaUploadAction.UPLOAD, // or VERIFY, PUBLISH
     });
 
     console.log('Success');
@@ -86,8 +86,9 @@ run().catch((e) => {
 - `email` (string) – Developer account email.
 - `password` (string) – Developer account password.
 - `packagePath` (string) – Path to the extension archive (zip or crx) to upload.
+- `debug` (boolean) – Enable headful debugging. Defaults to `false`.
 - `action` ("verify" | "upload" | "publish") – Behavior:
-  - `verify`: Only verifies access by loading the package page and then exits.
+  - `verify`: Only verifies access by loading the package page and then exits (requires only `email` and `password` params).
   - `upload`: Uploads a new extension package. Does not auto-submit for moderation.
   - `publish`: Uploads a new extension package and then clicks “Submit for moderation”.
 

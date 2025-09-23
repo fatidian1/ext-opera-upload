@@ -4,10 +4,11 @@ export enum OperaUploadAction {
   PUBLISH = 'publish',
 }
 export type OperaUploadOptions = {
-  packageId: string;
+  action: OperaUploadAction;
   email: string;
   password: string;
-  packagePath: string;
-  action: OperaUploadAction;
+  packagePath?: string;
+  packageId?: string;
+  debug?: string;
 };
 export function extOperaUpload(options: OperaUploadOptions): Promise<void>;
